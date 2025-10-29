@@ -1,0 +1,5 @@
+﻿  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  Создание кода
+  All 5 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Создание кода завершено
+  DllToInject.vcxproj -> C:\Users\Alex.tutu\Desktop\DllInjector-master\x64\Release\DllToInject.dll
